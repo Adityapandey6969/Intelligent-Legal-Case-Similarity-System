@@ -1,4 +1,4 @@
-# Intelligent Legal Case Similarity & Explainable Retrieval System
+#  ⚖️ Intelligent Legal Case Similarity & Explainable Retrieval System
 
 
 

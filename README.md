@@ -1,7 +1,6 @@
 # Intelligent Legal Case Similarity & Explainable Retrieval System
 
-> **College Project** | NLP Lab · 2025–26  
-> Group: Aditya N. Pandey · Chhavi Sharma · Hemakshi Yeole · Himanshu Madan
+
 
 ---
 

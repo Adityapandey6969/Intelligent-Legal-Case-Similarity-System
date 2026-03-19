@@ -141,3 +141,9 @@ Final Score = 0.70 × Semantic (SBERT + Cross-Encoder)
 - **spaCy** — NLP pipeline & NER
 - **scikit-learn** — TF-IDF
 - **Plotly / Matplotlib / WordCloud** — Visualization
+
+
+
+## NOTE: Not uploaded dataset as it is very large and crosses the GITHUB's limit....SORRYYYYY :(
+## LINK DATASET: https://www.kaggle.com/datasets/adarshsingh0903/legal-dataset-sc-judgments-india-19502024
+
